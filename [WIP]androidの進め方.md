@@ -93,9 +93,110 @@ res/values/styles.xmlを修正する
 先ほど作成した色を用いて配色を決定している。
 これで、ツールバーなどに色がつくようになる
 
-### viewの雛形の作成
+## viewの雛形の作成
+### Navigation Drawerを使う場合
 
+res/layout/activity_main.xml
+``` xml
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v4.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
 
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
 
+        <RelativeLayout
+            android:id="@+id/fragment_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+        </RelativeLayout>
+
+        <android.support.v7.widget.Toolbar
+            android:id="@+id/tool_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/colorPrimary"
+            android:minHeight="?attr/actionBarSize"/>
+    </FrameLayout>
+
+    <android.support.design.widget.NavigationView
+        android:id="@+id/navigation"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/drawer_header"
+        app:menu="@menu/drawer_menu" />
+</android.support.v4.widget.DrawerLayout>
+```
+ナビゲーションメニュー用の以下の2つのレイアウトも追加する
+res/layout/drawer_header.xml
+``` xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+</LinearLayout>
+```
+
+res/menu/drawer_menu.xml
+``` xml
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/presentaions"
+            android:icon="@mipmap/ic_launcher"
+            android:title="hoge"/>
+        <item
+            android:id="@+id/members"
+            android:icon="@mipmap/ic_launcher"
+            android:title="fuga"/>
+
+        <!-- Sub Headerを作成 -->
+        <item
+            android:id="@+id/navigation_sub_header"
+            android:title="setting">
+            <menu>
+                <item
+                    android:id="@+id/about"
+                    android:icon="@mipmap/ic_launcher"
+                    android:title="piyo"/>
+            </menu>
+        </item>
+    </group>
+</menu>
+```
+
+### navigation Drawerを使わない場合
+res/layout/activity_main.xml
+``` xml
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </RelativeLayout>
+
+    <android.support.v7.widget.Toolbar
+        android:id="@+id/tool_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        android:minHeight="?attr/actionBarSize" />
+</FrameLayout>
+```
 
 
