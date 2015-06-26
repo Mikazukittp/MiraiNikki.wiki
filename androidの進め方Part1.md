@@ -28,7 +28,8 @@ androidのアプリ作成の1歩目を書いてみました。
 - Blank Activity with Fragmentを選択する
 
 ## gitignoreの作成
-まず、何も考えず作成したディレクトリ内に .gitignoreを追加する
+まず、何も考えず作成したディレクトリ内に .gitignoreを追加する。
+
 内容は[こちらの記事](http://qiita.com/amanoiverse/items/71b7dccf992b33930c35)を参照した
 
 # 2.使用ライブラリの設定
