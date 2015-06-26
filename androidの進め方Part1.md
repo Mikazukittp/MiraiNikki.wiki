@@ -1,7 +1,10 @@
 androidのアプリ作成の1歩目を書いてみました。
 
 # 目次
-- [0.環境] (#0.環境)
+- [0.環境] (#0環境)
+- [1.プロジェクト作成] (#1プロジェクト作成)
+- [2.使用ライブラリの設定] (#2使用ライブラリの設定)
+- [3.style, viewの基本設定] (#3style,-viewの基本設定)
 
 # 0.環境
 - Mac OS X Yosemite
@@ -28,7 +31,7 @@ androidのアプリ作成の1歩目を書いてみました。
 まず、何も考えず作成したディレクトリ内に .gitignoreを追加する
 内容は[こちらの記事](http://qiita.com/amanoiverse/items/71b7dccf992b33930c35)を参照した
 
-# 2. 使用ライブラリの設定
+# 2.使用ライブラリの設定
 ## 使用するライブラリをbuild.gradleに追加
 今回は以下の3つのライブラリを使用します
 - [Android Design Support Library](http://android-developers.blogspot.jp/2015/05/android-design-support-library.html) ([API](http://developer.android.com/reference/android/support/design/widget/package-summary.html))
@@ -43,7 +46,7 @@ compile 'com.jakewharton:butterknife:6.1.0'
 compile 'com.squareup.retrofit:retrofit:1.9.0'
 ```
 
-# 3. style, viewの基本設定
+# 3.style, viewの基本設定
 ## 配色を決定する
 まずは仮置きでもいいので、アプリのメインカラーとアクセントカラーを決める。
 [こういうところ](http://www.materialui.co/colors)を参考にRGB値を決めると良い
