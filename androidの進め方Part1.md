@@ -1,6 +1,9 @@
 androidのアプリ作成の1歩目を書いてみました。
 
-環境
+# 目次
+- [0.環境] (#0.環境)
+
+# 0.環境
 - Mac OS X Yosemite
 - android studio AI-141.2024585
  - SDK Tools Rev. 24.3.3
@@ -15,7 +18,7 @@ androidのアプリ作成の1歩目を書いてみました。
 2015/06/26現在最新
 
 
-# 1. プロジェクト作成
+# 1.プロジェクト作成
 ## android studioで新規projectの作成
 - company domainはなんでもいい
 - Minimum SDKの設定も初期値で問題ないはず（理由がない限りAPI16以上でいいはず）
