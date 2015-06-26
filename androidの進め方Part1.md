@@ -64,11 +64,11 @@ res/values/colors.xmlを作成する
     <color name="theme800">#00695C</color>
     <color name="accent500">#FFB300</color>
 
-    <!-- Greyscales -->
-    <color name="grey200">#EEEEEE</color>
-    <color name="grey400">#BDBDBD</color>
-    <color name="grey600">#757575</color>
-    <color name="grey800">#424242</color>
+    <!-- Grayscales -->
+    <color name="gray200">#EEEEEE</color>
+    <color name="gray400">#BDBDBD</color>
+    <color name="gray600">#757575</color>
+    <color name="gray800">#424242</color>
     <color name="black">#000000</color>
     <color name="white">#FFFFFF</color>
 </resources>
