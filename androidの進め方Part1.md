@@ -34,13 +34,13 @@ androidのアプリ作成の1歩目を書いてみました。
 
 # 2.使用ライブラリの設定
 ## 使用するライブラリをbuild.gradleに追加
-今回は以下の3つのライブラリを使用します
+今回は以下の3つのライブラリを使用する。
 - [Android Design Support Library](http://android-developers.blogspot.jp/2015/05/android-design-support-library.html) ([API](http://developer.android.com/reference/android/support/design/widget/package-summary.html))
 - [Butter Knife](http://jakewharton.github.io/butterknife/)
 - [Retrofit](http://square.github.io/retrofit/)
 
 
-なので、app/build.gradleのdependenciesの中に以下を追記します。
+なので、app/build.gradleのdependenciesの中に以下を追記。
 ``` gradle
 compile 'com.android.support:design:22.2.0'
 compile 'com.jakewharton:butterknife:6.1.0'
