@@ -96,6 +96,11 @@ res/values/styles.xmlを修正する
 </resources>
 ```
 
+manifests/AndroidManifetst.xml
+9行目を今作成したAppTheme.NoActionBarに置き換える
+```
+android:theme="@style/AppTheme.NoActionBar">
+```
 先ほど作成した色を用いて配色を決定している。
 これで、ツールバーなどに色がつくようになる
 
