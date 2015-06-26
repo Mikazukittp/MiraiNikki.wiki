@@ -348,9 +348,6 @@ public class MainActivity extends AppCompatActivity {
 
         setSupportActionBar(mToolbar);
         final ActionBar actionBar = getSupportActionBar();
-        if (actionBar != null) {
-            actionBar.setDisplayShowHomeEnabled(true);
-        }
 
         FragmentManager fragmentManager = getSupportFragmentManager();
         FragmentTransaction transaction = fragmentManager.beginTransaction();
