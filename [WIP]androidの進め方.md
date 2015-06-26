@@ -40,3 +40,62 @@ compile 'com.jakewharton:butterknife:6.1.0'
 compile 'com.squareup.retrofit:retrofit:1.9.0'
 ```
 
+# 3. style, viewの基本設定
+## 配色を決定する
+まずは仮置きでもいいので、アプリのメインカラーとアクセントカラーを決める。
+[こういうところ](http://www.materialui.co/colors)を参考にRGB値を決めると良い
+
+res/values/colors.xmlを作成する
+``` xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Based on http://www.google.com/design/spec/style/color.html -->
+
+    <!-- Theme & Accent -->
+    <color name="theme400">#26A69A</color>
+    <color name="theme600">#00897B</color>
+    <color name="theme800">#00695C</color>
+    <color name="accent500">#FFB300</color>
+
+    <!-- Greyscales -->
+    <color name="grey200">#EEEEEE</color>
+    <color name="grey400">#BDBDBD</color>
+    <color name="grey600">#757575</color>
+    <color name="grey800">#424242</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
+```
+themeやaccentのあとの数字は、先ほどの[リンク先](http://www.materialui.co/colors)や[googleのマテリアルデザインの公式ページ](http://www.google.com/design/spec/style/color.html)の数字に準拠
+
+## style(テーマ)を作成する
+res/values/styles.xmlを修正する
+``` xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="android:windowBackground">@color/gray200</item>
+        <item name="colorPrimary">@color/theme600</item>
+        <item name="colorPrimaryDark">@color/theme800</item>
+        <item name="colorAccent">@color/accent500</item>
+        <item name="colorControlNormal">@color/gray800</item>
+        <item name="colorControlActivated">@color/accent500</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionModeOverlay">true</item>
+    </style>
+</resources>
+```
+
+先ほど作成した色を用いて配色を決定している。
+これで、ツールバーなどに色がつくようになる
+
+### viewの雛形の作成
+
+
+
+
+
