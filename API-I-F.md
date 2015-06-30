@@ -126,7 +126,8 @@ GET http://localhost:3000/api/v1/post
     "created_at": "2015-06-30T12:43:16.510Z",
     "updated_at": "2015-06-30T12:43:16.510Z"
   }
-]```
+]
+```
 
 ## 詳細情報取得
 ### request
