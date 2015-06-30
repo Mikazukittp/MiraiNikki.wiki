@@ -7,7 +7,7 @@ POST http://localhost:3000/api/v1/user
 ```
 #### parameter
 |key|value|
-|:---:|:---:|
+|---:|:---|
 |user[username]| sample|
 |user[password]|password1!|
 
@@ -30,7 +30,7 @@ POST http://localhost:3000/api/v1/user
 ```
 #### parameter
 |key|value|
-|:---:|:---:|
+|---:|:---|
 |username| sample|
 |password|password1!|
 
@@ -73,13 +73,13 @@ POST http://localhost:3000/api/v1/post
 ```
 ### parameter
 | key | value |
-|:---:|:---:|
+|---:|:---|
 |post[content]|ランボルギーニを買う|
 |post[date]|2020-4-1|
 
 ### header
 | key | value |
-|:---:|:---:|
+|---:|:---|
 |uid|1|
 |token|/fmJUtqOxE7hDibXB4g/GvpS5nwqbgn6|
 
@@ -103,7 +103,7 @@ GET http://localhost:3000/api/v1/post
 
 ### header
 | key | value |
-|:---:|:---:|
+|---:|:---|
 |uid|1|
 |token|/fmJUtqOxE7hDibXB4g/GvpS5nwqbgn6|
 
@@ -136,7 +136,7 @@ GET http://localhost:3000/api/v1/post/1
 
 ### header
 | key | value |
-|:---:|:---:|
+|---:|:---|
 |uid|1|
 |token|/fmJUtqOxE7hDibXB4g/GvpS5nwqbgn6|
 
